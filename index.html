@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dude-Oracle</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="app">
+    <h1>Dude‑Oracle</h1>
+    <p class="tagline">A deterministic wisdom engine.</p>
+
+    <form id="oracle-form">
+      <textarea id="question" placeholder="Ask the Dude‑Oracle..." rows="4"></textarea>
+      <button type="submit">Consult the Dude</button>
+    </form>
+
+    <section id="answer" class="hidden">
+      <h2 id="answer-title"></h2>
+      <p id="answer-body"></p>
+      <p class="reflection-label">Reflection:</p>
+      <p id="answer-reflection"></p>
+
+      <p class="debug">
+        <strong>Route:</strong> <span id="answer-route"></span>
+      </p>
+    </section>
+  </main>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
